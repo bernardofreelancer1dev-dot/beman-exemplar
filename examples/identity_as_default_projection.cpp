@@ -22,7 +22,7 @@ namespace exe = beman::exemplar;
 // Class with a pair of values.
 struct Pair {
     int         n;
-    std::string s;
+    std::string s ;
 
     // Output the pair in the form {n, s}.
     // Used by the range-printer if no custom projection is provided (default: identity projection).
